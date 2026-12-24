@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', () => Cart.init());
     { name: 'Trudermal Halo LED Hair Growth Cap', url: '/products/halo.html', price: 'NZD $799', kw: 'hair growth cap halo scalp loss thinning shedding 660nm red light' },
     { name: 'Trudermal Glow LED Face Mask', url: '/products/glow.html', price: 'NZD $689', kw: 'face mask glow acne wrinkles fine lines led blue red near infrared wavelength' },
     { name: 'LED Neck & Décolletage Mask', url: '/products/neck.html', price: 'NZD $689', kw: 'neck decolletage chest crepey firming 1072nm anti ageing aging' },
-    { name: 'Microneedling Infusion Kit', url: '/products/microneedling.html', price: 'from NZD $174', kw: 'microneedling micro infusion serum 24k gold stamp collagen peptide' },
+    { name: 'Microneedling Infusion Kit', url: '/products/microneedling.html', price: 'NZD $218', kw: 'microneedling micro infusion serum 24k gold stamp collagen peptide' },
     { name: 'Trudermal Pro LED Device', url: '/products/pro.html', price: 'NZD $4,999', kw: 'pro professional clinic full body device panel' },
     { name: 'Bundles — Save 20%', url: '/products/bundles.html', price: 'from NZD $727', kw: 'bundle bundles save set glow grow combo deal' }
   ];
