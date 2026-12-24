@@ -26,7 +26,7 @@
 <body>
 
 <div class="announcement">
-  Free shipping on all NZ orders &nbsp;·&nbsp; Boosts serum absorption up to 200% &nbsp;·&nbsp; 90-Day Money-Back Guarantee
+  Free shipping on all NZ orders &nbsp;·&nbsp; Boosts serum absorption up to 200%
 </div>
 
 <nav class="nav">
@@ -105,24 +105,17 @@
           <span class="badge badge--gold">24k Gold Stamp</span>
           <span class="badge badge--gold">+200% Absorption</span>
           <span class="badge">Peptide Serum Included</span>
-          <span class="badge">90-Day Money Back</span>
         </div>
 
-        <!-- Pricing options: Select your Supply (matches Trudermal) -->
-        <div style="font-weight:600; font-size:0.8rem; letter-spacing:0.04em; margin-top:8px;">Select your supply — bundle &amp; save</div>
-        <div class="price-options" id="mn-options">
-          <label class="price-option is-active"><input type="radio" name="mn-supply" value="6wk" data-price="174" data-label="6 Week Supply" checked><span class="price-option__name">6 Week Supply<br><span style="font-weight:400; font-size:0.75rem; color:var(--text-mute);">3 treatments · 1 box</span></span><span class="price-option__price">NZD $174</span></label>
-          <label class="price-option"><input type="radio" name="mn-supply" value="3mo" data-price="239" data-label="3 Month Supply"><span class="price-option__name">3 Month Supply <span class="price-option__save">Most popular</span><br><span style="font-weight:400; font-size:0.75rem; color:var(--text-mute);">6 treatments · 2 boxes</span></span><span class="price-option__price">NZD $239 <s style="color:var(--text-mute); font-weight:400;">$348</s></span></label>
-        </div>
+        <p><strong>6 Week Supply</strong> · 3 treatments · 1 box</p>
 
         <div class="product-hero__guarantees">
           <div class="guarantee-item">Free NZ Shipping</div>
-          <div class="guarantee-item">90-Day Money Back</div>
           <div class="guarantee-item">Face · Neck · Hands</div>
         </div>
 
         <div class="product-hero__cta">
-          <button class="btn btn--primary btn--lg" id="mn-buy">Buy securely</button>
+          <a class="btn btn--primary btn--lg" href="https://buy.stripe.com/3cI6ozcKx4y12cBbovfnO05">Buy securely</a>
           <a href="bundles.html" class="btn btn--outline">View Bundles — Save 20%</a>
         </div>
 
@@ -333,7 +326,6 @@
     <details class="faq-item"><summary>How often should I use it?</summary><div class="faq-item__body">Follow the kit's recommended schedule — typically every 1–2 weeks — and always allow skin to recover between sessions.</div></details>
     <details class="faq-item"><summary>Can I use my own serums?</summary><div class="faq-item__body">The kit is formulated to work with its included peptide serum for safe, predictable results.</div></details>
     <details class="faq-item"><summary>Can it be combined with LED light therapy?</summary><div class="faq-item__body">Yes — it pairs well with the Glow or Neck LED masks as part of a complete routine.</div></details>
-    <details class="faq-item"><summary>What's the 90-Day Money-Back Guarantee?</summary><div class="faq-item__body">If you're not satisfied, you're covered by a 90-day money-back guarantee — contact support to submit a claim.</div></details>
   </div>
 </section>
 
@@ -452,28 +444,6 @@
 <!-- Lightbox -->
 <div class="lightbox"><img alt=""></div>
 
-<script>
-(function(){
-  var opts = document.querySelectorAll('#mn-options .price-option');
-  var priceEl = document.getElementById('mn-price');
-  function selected(){ return document.querySelector('#mn-options input:checked'); }
-  function refresh(){
-    opts.forEach(function(o){ o.classList.toggle('is-active', o.querySelector('input').checked); });
-    var inp = selected();
-    priceEl.innerHTML = 'NZD $' + Number(inp.dataset.price).toFixed(2);
-  }
-  opts.forEach(function(o){ o.querySelector('input').addEventListener('change', refresh); });
-  refresh();
-  document.getElementById('mn-buy').addEventListener('click', function(){
-    var inp = selected();
-    var paymentLinks = {
-      '6wk': 'https://buy.stripe.com/3cI6ozcKx4y12cBbovfnO05',
-      '3mo': 'https://buy.stripe.com/4gMeV5fWJ1lP2cBdwDfnO06'
-    };
-    window.location.href = paymentLinks[inp.value];
-  });
-})();
-</script>
 <script src="../js/gallery.js"></script>
 </body>
 </html>
